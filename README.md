@@ -1,16 +1,16 @@
-## Hi there 👋
+## About Me
 
-<!--
-**gihad647/gihad647** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Gihad, a Computer Science graduate from Ain Shams University (2026).
+I focus on backend development with C# and ASP.NET Core, and I'm interested in bringing AI into software applications.
 
-Here are some ideas to get you started:
+**Backend:** C#, ASP.NET Core, RESTful APIs, Entity Framework Core, SQL Server  
+**Architecture:** Clean Architecture, CQRS, MediatR  
+**AI:** Python, PyTorch, NLP, Graph RAG  
+**Tools:** Git, Docker, Swagger/OpenAPI, Jira
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+- **TestMate:** AI-powered software testing and repair (graduation project)
+- **Job Application Management System:** ASP.NET Core backend (bootcamp project)
+- **TravelSocial:** ASP.NET MVC web app for sharing travel experiences
+
+I'm looking for Junior Backend, .NET Developer and Software Engineer opportunities.
